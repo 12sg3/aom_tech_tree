@@ -55,8 +55,6 @@ body {
     color: #4d3617;
 } */
 
-
-
 .credits p {
     margin-bottom: 0;
 }
@@ -488,6 +486,7 @@ hr {
 .node:hover {
     cursor: pointer;
 }
+
 
 .is-highlight-mg-panel {
     stroke: #fff;
