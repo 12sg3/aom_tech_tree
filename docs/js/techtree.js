@@ -6,7 +6,6 @@ import { Caret_SP } from "./addNewLaneToTreeSP.js";
 import { connectionsToAddMatrices } from "./connectionsToAdd.js";
 import { buildingCaretsToSkipCenteringForId } from "./buildingCaretsToSkipCentering.js";
 import jsonData from '../data.json' with { type: 'json' };
-// previously named TYPES, renamed to CARET_TYPES to avoid confusion with item types (unit/tech/building)
 export const CARET_TYPES = {
     'BUILDING': { colour: '#922602', type: 'BUILDING', name: 'Building' },
     'UNIT': { colour: '#3a6a80', type: 'UNIT', name: 'Unit' },
@@ -60,7 +59,6 @@ if (jsonData[SELECTED_MAJOR_GOD_ID.id].Type !== 'major_god') {
 }
 // maybe add "'s" to WORDS_ALL_LOWERCASE 
 const WORDS_ALL_LOWERCASE = ['of', 'the', 'and', 'vs', 'vs.', 'with', 'a', 'an', 'in', 'on', 'for', 'to', 'by', 'from'];
-// test if it works
 export function formatName(originalname) {
     if (originalname === 'ame-no-uzume') {
         return 'Ame-No-Uzume';
@@ -74,14 +72,12 @@ export function formatName(originalname) {
     for (let i = 0; i < words.length; i++) {
         const word = words[i];
         if (!WORDS_ALL_LOWERCASE.includes(word)) {
-            // words[i] = word.replace(/\b\w/g, word => word.toUpperCase());
             words[i] = titleCase(word).replace('(hero)', '(Hero)');
         }
     }
     name = words.join(' ').replace("'S", "'s");
     const items = name.split('\n');
     for (let i = 0; i < items.length; i++) {
-        // console.log('inFormatName -items[i]: ', items[i]);
         const item = items[i];
         if (items[i].length > 10) {
             let space = item.indexOf(' ');
@@ -138,9 +134,7 @@ export class Tree {
             mythic_2: 0,
         };
         this.padding_tree = 20; //20 // between lanes-(lie left padding), appears at the front/left of the lane, and at left hand side/start of tree adds
-        // this.height = Math.max(window.innerHeight - 2 * (this.padding_tree), 100); // this.height = Math.max(window.innerHeight - 80, 100);
         this.height = Math.max(window.innerHeight - 2 * (window.innerHeight * 0.03367), 100);
-        // this.height = Math.max(window.innerHeight - (window.innerHeight * 0.2), 100); // this.height = Math.max(window.innerHeight - 80, 100); 20 / 609 = 0.0328, 3.28% - 20 /594px = 0.03367 // *0.2 works well for the three samlple sizes
         this.width = 0;
         this.element_height = 0;
         this.lanes = [];
@@ -151,28 +145,19 @@ export class Tree {
         this.element_offset = 0;
         this.element_offset_size_factor = 1;
     }
-    // this.element_height is a fraction of height // 8 element_heights and 10 gaps
-    // 34.255
-    // not sure if archaic_1 is correct of if it should be archaic_1_y
     updateOffsets() {
         // this sets caret size
         // this.element_height = (this.height * 0.95) / 4 / 3.25; // this.height / 4 / 3 // *0.95 is to get the bottom row (mythic_2) to fit
         this.element_height = (this.height) / 4 / 3 * 1.04; // this.height / 4 / 3 //
         // let element_offset = this.element_height / 3 /(1 + (0.1 * 2 / 3)); // this.element_height / 2 // vert distance between carets in the same column *1/2 gap is half caret *1/3 gap is 1/3 a caret 
         this.element_offset = this.element_height / 3; // * 0.9 // space between lanes/rows
-        // let element_offset = 0;
         console.log('this.element_height / 3: ', this.element_height / 3); //decreasing element offset does not incease element_height 
         console.log('this.element_height / 3 * 0.6: ', this.element_height / 3 * 0.6);
-        // console.log('in updateOffsets - this.element_height: ', this.element_height, 'element_offset: ', element_offset);
         console.log('@^@ this.height: ', this.height);
         console.log('@^@ this.element_height: ', this.element_height);
         console.log('@^@ this.element_offset: ', this.element_offset);
-        // element_height = 49.313;
-        // element_offset = 16.438;
-        // this.heihgt = 569;
         this.offsets_y.archaic_1 = this.padding_tree - 10 + this.extra_y_offset; // this.padding = 20, -10 moves top of age row icons down to give them visible border. padding=10 reintroduces verticle scroll bar
         this.offsets_y.archaic_2 = this.offsets_y.archaic_1 + this.element_height + this.element_offset + this.extra_y_offset;
-        // this.offsets_y.archaic_2 = this.offsets_y.archaic_1 + this.element_height + element_offset;
         this.offsets_y.classical_1 = this.offsets_y.archaic_2 + this.element_height + this.element_offset + this.extra_y_offset + this.extra_y_offset_2;
         this.offsets_y.classical_2 = this.offsets_y.classical_1 + this.element_height + this.element_offset + this.extra_y_offset;
         this.offsets_y.heroic_1 = this.offsets_y.classical_2 + this.element_height + this.element_offset + this.extra_y_offset + this.extra_y_offset_2;
@@ -182,7 +167,6 @@ export class Tree {
         this.offsets_y.mythic_2 = this.offsets_y.mythic_1 + this.element_height + this.element_offset + this.extra_y_offset; //added -10
     }
     updatePositions() {
-        // console.log('UP top - this.lanes: ', this.lanes);
         for (let lane of this.lanes) {
             lane.updatePositions(this.offsets_y, this.element_height);
         }
@@ -193,12 +177,8 @@ export class Tree {
         }
         this.width = x;
         for (let lane of this.lanes) {
-            // console.log('this.height: ', this.height);
-            // console.log('this.element_height: ', this.element_height);
-            // console.log('this.offsets_y: ', this.offsets_y , 'this.element_height: ', this.element_height);
             lane.updatePositions(this.offsets_y, this.element_height);
         }
-        // console.log('UP bottom - this.lanes: ', this.lanes);
     }
     getDefaultCaretHeight() {
         console.log('vBv this.lanes.length: ', this.lanes.length);
@@ -238,26 +218,18 @@ export class Lane {
         this.x = 0;
         this.y = 0;
         this.width = 0;
-        this.padding_lane = 10; //10 // add space between carets in the same row
+        this.padding_lane = 10;
     }
     getPaddingLane() {
         return this.padding_lane;
     }
     updatePositions(offsets_y, element_length) {
         let lane_width = 0;
-        // console.log('Object.keys(this.rows): ', Object.keys(this.rows));
         for (let r of Object.keys(this.rows)) {
-            // console.log('r: ', r);
-            // console.log('offsets[r]: ', offsets[r]);
-            // console.log('this.rows[r][i]: ', this.rows[r][i]);
             let x = this.x;
             let row_width = 0;
-            // console.log('this.rows[r].length: ', this.rows[r].length);
-            // console.log('this.rows[r]: ', this.rows[r]);
-            // console.log('r: ', r, 'this.rows: ', this.rows);
             for (let i = 0; i < this.rows[r].length; i++) {
                 try {
-                    // console.log('***r: ', r,'i: ', i,'this.rows[r][i]: ',this.rows[r][i], 'x :', x, 'this.rows[r][i].width:', this.rows[r][i].width, 'this.padding: ', this.padding);
                     console.log('UP! r:', r, 'offsets_y[r]:', offsets_y[r]);
                     console.log('UP! this.rows[r][i].y before: ', this.rows[r][i].y);
                     this.rows[r][i].y = offsets_y[r]; //maybe caret.y is set here
@@ -272,7 +244,7 @@ export class Lane {
                     console.error('An error occured: ', error.message);
                     console.log('error, r: ', r);
                     console.log('this.rows[r]: ', this.rows[r]);
-                    console.log('this.rows[r][i]: ', this.rows[r][i]); //
+                    console.log('this.rows[r][i]: ', this.rows[r][i]);
                 }
             }
             lane_width = Math.max(lane_width, row_width);
@@ -286,14 +258,11 @@ export class Lane {
                 }
             }
         }
-        // ToDo - add getConnections
         let connections = getConnections();
-        // console.log('connections', connections);
         let carets = this.nonBuidingCarets();
         for (let connection of connections) {
             let from = connection[0];
             let to = connection[1]; // not used??
-            // console.log('connection: ', connection,'from connection[0]: ', from, 'to connection[1]: ', to, 'to.x:', to.x);
             let allConnectionsForFrom = connections.filter(c => c[0] === from && carets.has(c[0]) && carets.has(c[1]));
             let allRelevantTos = allConnectionsForFrom.map(c => c[1]);
             let allRelevantTosXval = allRelevantTos.map(to_ => carets.get(to_).x);
@@ -352,7 +321,7 @@ export class Caret {
     constructor(type, name, id) {
         this.type = type;
         this.name = name;
-        this.id = PREFIX[type.type] + formatId(id); //
+        this.id = PREFIX[type.type] + formatId(id);
         this.width = 100;
         this.height = 100;
         this.x = 0;
@@ -363,70 +332,41 @@ export class Caret {
     }
 }
 export function formatId(string) {
-    // return string.toString().replace(/\s/g, '_').replace(/\//g, '_').toLowerCase();
     return string.toString().toLowerCase();
 }
 export function getName(obj_name_id) {
-    // let nameFormatted = obj_name_id.name.toString().replace(/_/g, ' ');
-    // if (nameFormatted.length > 9) {
-    //     let lastSpaceIndex = nameFormatted.lastIndexOf(' ');
-    //     nameFormatted = `${nameFormatted.slice(0,lastSpaceIndex)}\n${nameFormatted.slice(lastSpaceIndex)}`;
-    // }
     let nameFormatted = jsonData[obj_name_id.id]["Name"];
-    // console.log('nameFormatted: ', nameFormatted);
     return nameFormatted;
 }
 export function building(obj_name_id) {
     const caret = new Caret(CARET_TYPES.BUILDING, getName(obj_name_id), obj_name_id.id);
-    // const caret = new Caret(CARET_TYPES.BUILDING, getName(obj_name_id, 'buildings'), obj_name_id.id);
-    // console.log('caret: ', caret);
     return caret;
-    // return new Caret(TYPES.BUILDING, getName(obj_name_id, 'buildings'), obj_name_id.id);
 }
 export function unit(obj_name_id) {
-    // console.log('unit called. obj_name_id: ', obj_name_id)
-    // return new Caret(TYPES.UNIT, getName(obj_name_id, 'units'), obj_name_id.id);
     const caret = new Caret(CARET_TYPES.UNIT, getName(obj_name_id), obj_name_id.id);
-    // const caret = new Caret(CARET_TYPES.UNIT, getName(obj_name_id, 'units'), obj_name_id.id);
-    // console.log('caret: ', caret);
     return caret;
 }
 export function tech(obj_name_id) {
     return new Caret(CARET_TYPES.TECHNOLOGY, getName(obj_name_id), obj_name_id.id);
 }
 export function major_god(obj_name_id) {
-    // console.log('MG - obj_name_id: ', obj_name_id);
-    // console.log('obj_name_id.id: ', obj_name_id.id);
-    // console.log("getName(obj_name_id, 'units'): ",getName(obj_name_id, 'units'));
     const caret = new Caret(CARET_TYPES.MAJOR_GOD, getName(obj_name_id), obj_name_id.id);
-    // console.log('caret: ', caret);
     return caret;
 }
 export function minor_god(obj_name_id) {
-    // console.log('Minor God - obj_name_id: ', obj_name_id);
-    // console.log('obj_name_id.id: ', obj_name_id.id);
-    // console.log("getName(obj_name_id, 'units'): ",getName(obj_name_id, 'units'));
     const caret = new Caret(CARET_TYPES.MINOR_GOD, getName(obj_name_id), obj_name_id.id);
-    // console.log('caret: ', caret);
     return caret;
 }
 export function god_power(obj_name_id) {
-    // console.log('God Power - obj_name_id: ', obj_name_id);
-    // console.log('obj_name_id.id: ', obj_name_id.id);
-    // console.log("getName(obj_name_id, 'units'): ",getName(obj_name_id, 'units'));
     const caret = new Caret(CARET_TYPES.GOD_POWER, getName(obj_name_id), obj_name_id.id);
     console.log('caret GP: ', caret);
     return caret;
 }
 export function bushido_god_blessing(obj_name_id) {
-    // console.log('God Power - obj_name_id: ', obj_name_id);
-    // console.log('obj_name_id.id: ', obj_name_id.id);
-    // console.log("getName(obj_name_id, 'units'): ",getName(obj_name_id, 'units'));
     const caret = new Caret(CARET_TYPES.BUSHIDO_GOD_BLESSING, getName(obj_name_id), obj_name_id.id);
     console.log('caret B_GP: ', caret);
     return caret;
 }
-// to-add-blank-dummy-slot
 let blankID_Count = 0;
 function get_next_BlankID() {
     blankID_Count++;
