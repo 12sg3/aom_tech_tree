@@ -3,7 +3,6 @@ export const UNIT = 'unit';
 export const BUILDING = 'building';
 export const TECH = 'tech';
 export const BLANK = 'blank';
-// import { BLANK } from "./majorGodLaneMatrices.js";
 export const MAJOR_GOD = 'major_god';
 export const MINOR_GOD = 'minor_god';
 export const GOD_POWER = 'god_power';
@@ -44,7 +43,6 @@ function applyDataWrapper(item) {
             break;
     }
 }
-// mythic_1
 export function addNewLaneToTree(tree, rowsMatrix) {
     let lane = new Lane();
     for (let i = 0; i < rowsMatrix.length; i++) {
