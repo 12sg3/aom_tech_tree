@@ -728,7 +728,6 @@ export function getHelpText(name, id) {
                     
                     } else {
                         descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: Adds ${effect.amount} to ${formatEffectText(effect.action)} Work Rate for ${formatEffectText(effect.unittype)}`;
-                        // descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: ${formatEffectText(effect.action)} Work Rate for ${formatEffectText(effect.unittype)}: +${Math.round(1 - (Number(effect.amount)) * 100)}%`;
                     }  
                 }
 
@@ -775,15 +774,11 @@ export function getHelpText(name, id) {
                 if (effect.type === 'Data' && effect.subtype === 'Damagebonus') {
                     if (effect.relativity === 'Absolute') {
                         descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: Adds ${formatEffectText(effect.subtype)} against ${formatEffectText(effect.unittype)} +${(Number(effect.amount))}x (${Number(effect.amount) * 100}%)`;
-                    } else { //effect.relativity === 'BasePercent' 
+                    } else { 
                         descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: Adds ${formatEffectText(effect.subtype)} against ${formatEffectText(effect.unittype)} +${Math.round(((Number(effect.amount)) - 1) * 100)}%`;
                     }
                 }
-                
-                // if (effect.type === 'Data' && effect.subtype === 'Damagebonus') {
-                //     descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: ${formatEffectText(effect.action)} ${formatEffectText(effect.subtype)} against ${formatEffectText(effect.unittype)} +${Math.round((Number(effect.amount) -1) * 100)}%`;
-                // }
-
+               
                 if (effect.type === 'Data', effect.subtype === 'TrainPoints') {
                     descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: Train Time -${Math.round((1 - Number(effect.amount)) * 100)}%`;
                 }
@@ -867,10 +862,6 @@ export function getHelpText(name, id) {
                 }
 
                 
-                
-
-                
-                
                 // need to fix
                 // • Villager: Gather Work Rate for Gold Resource: +-109%%%
 
@@ -890,7 +881,6 @@ export function getHelpText(name, id) {
             }
             // for omen of malinalco - doesn't work, need to fix
             console.log('descriptionTextBR: ', descriptionTextBR);
-            // descriptionTextBR = descriptionTextBR.replace(/\\n/g, '<br>');
             descriptionTextBR = descriptionTextBR.replaceAll('\\n', '<br>');
         }
     }
@@ -923,7 +913,6 @@ export function getHelpText(name, id) {
             const base_favor_cost = `<span class="cost favor" title="${removeDecimals(unit_data.cost)} Favor">${removeDecimals(unit_data.cost)}</span>`
             const recast_favor_cost = `<span class="cost favor" title="${removeDecimals(unit_data.repeatcost)} Favor">${removeDecimals(unit_data.repeatcost)}</span>`
             return `${formatName(name)} <br>• ${unit_data.LR} <br>• cooldown time: ${removeDecimals(unit_data.cooldown_time)}s <br>• Recast Cost:  ${base_favor_cost} ${unit_data.repeatcost ? `(+${recast_favor_cost} per additional recast)`: ''}`; 
-            // cost_str += `<span class="cost favor" title="${removeDecimals(unit_data.Favor_Cost)} Favor">${removeDecimals(unit_data.Favor_Cost)}</span> `;
         }
 
         if (unit_data.Type === "bushido_god_blessing") {
@@ -935,22 +924,10 @@ export function getHelpText(name, id) {
     return `Default: ${formatName(name)}, ${id} <br> !! NEED PROPER DETAILS IMPLEMENTATION !!`; // ${unit_data.cost}
 }
 
-function getAdvancedStats(name, id, type) {
-    return 'ADVANCED STATS TEST';
+// function getAdvancedStats(name, id, type) {
+//     return 'ADVANCED STATS TEST';
 
-    // let entitytype = getEntityType(type);
-    // const items = id.split('_', 1);
-    // id = id.substring(items[0].length + 1);
-    // let meta = data.data[entitytype][id];
-    // let text = ''
-    // if (meta !== undefined) {
-    //     text += arrayIfDefinedAndNonEmpty(meta.Attacks, '<h3>Attacks</h3>');
-    //     text += arrayIfDefinedAndNonEmpty(meta.Armours, '<h3>Armours</h3>');
-    // } else {
-    //     console.error('No metadata found for ' + name);
-    // }
-    // return text;
-}
+// }
 
 // function styleXRefBadges(name, id, type) {
 //     for (let civ of Object.keys(data.civ_names)) {
@@ -1041,34 +1018,6 @@ function positionHelptextToLeftOrRight(caret, helptext) {
     helptext.style.left = destX + 'px';
 }
 
-
 setTimeout(displayData, 50);
-// console.log('tree: ', tree);
 console.log('window.innerHeight: ', window.innerHeight);
 console.log('window.innerWidth: ', window.innerWidth);
-
-//26616px
-
-// console.log('tree: ', tree);
-// console.log('tree.offsetHeight: ', tree.offsetHeight);
-// console.log('tree.clientHeight: ', tree.clientHeight);
-
-// let techTree = document.getElementById('techtree');
-// console.log('techTree: ', techTree);
-// console.log('techTree.offsetHeight: ', techTree.offsetHeight);
-// console.log('techTree.clientHeight: ', techTree.clientHeight);
-
-// tree.height = techTree.clientHeight;
-
-// console.log('tree: ', tree);
-// console.log('tree.offsetHeight: ', tree.offsetHeight);
-// console.log('tree.clientHeight: ', tree.clientHeight);
-
-// function sum(a, b) {
-//     return a + b;
-// }
-
-// // export {sum};
-// module.exports = sum;
-
-

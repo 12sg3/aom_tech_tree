@@ -6,7 +6,6 @@ export const connectionsToAddMatrices = {
         [TOWN_CENTER_AZTEC, SETTLER],
         [TOWN_CENTER_AZTEC, QUIMICHIN_SPY],
         [MASONS, ARCHITECTS],
-        // [SECRETS_OF_THE_TITANS, TITAN_GATE_BUILDING],
         [CALPULLI, PICKAXE],
         [CALPULLI, HUSBANDRY],
         [CALPULLI, HAND_AXE],
@@ -94,7 +93,6 @@ export const connectionsToAddMatrices = {
         [TOWN_CENTER_AZTEC, SETTLER],
         [TOWN_CENTER_AZTEC, QUIMICHIN_SPY],
         [MASONS, ARCHITECTS],
-        // [SECRETS_OF_THE_TITANS, TITAN_GATE_BUILDING],
         [CALPULLI, PICKAXE],
         [CALPULLI, HUSBANDRY],
         [CALPULLI, HAND_AXE],
@@ -188,7 +186,6 @@ export const connectionsToAddMatrices = {
         [TOWN_CENTER_AZTEC, SETTLER],
         [TOWN_CENTER_AZTEC, QUIMICHIN_SPY],
         [MASONS, ARCHITECTS],
-        // [SECRETS_OF_THE_TITANS, TITAN_GATE_BUILDING],
         [CALPULLI, PICKAXE],
         [CALPULLI, HUSBANDRY],
         [CALPULLI, HAND_AXE],
@@ -321,8 +318,6 @@ export const connectionsToAddMatrices = {
 
         [SHRINE, KAGURA],
         [SHRINE, SACRED_CUSTODIANS],
-        // [SHRINE,GOHEI_WANDS],
-        // [SHRINE, SAKURA_GARDENS],
 
         [SENTRY_TOWER_JAPANESE, SIGNAL_FIRES],
         [SENTRY_TOWER_JAPANESE, GUARD_TOWER_JAPANESE],
@@ -418,20 +413,17 @@ export const connectionsToAddMatrices = {
         [TEMPLE_JAPANESE, JOROGUMO],
         [JOROGUMO, DEADLY_SNARE],
         [TEMPLE_JAPANESE, KAMAITACHI],
-        [KAMAITACHI, WIND_SICKLES], //remove valk
+        [KAMAITACHI, WIND_SICKLES], 
         [TENGU, ASCETIC_PRACTICES],
         [ONI, DEADLY_RAGE],
         [TEMPLE_JAPANESE, DEN_DEN_DRUMS],
         [TEMPLE_JAPANESE, IVORY_NETSUKE],
         [SHINIGAMI, ETERNAL_HAUNTING],
-        // [ETERNAL_HAUNTING, VENGEFUL_SHINIGAMI],
         [ONMORAKI, RESTLESS_ARMY],
         [KITSUNE, WISDOM_OF_NINE],
 
         
         [SHRINE, SACRED_CUSTODIANS],
-        // [SHRINE,GOHEI_WANDS],
-        // [SHRINE, SAKURA_GARDENS],
 
         [SENTRY_TOWER_JAPANESE, SIGNAL_FIRES],
         [SENTRY_TOWER_JAPANESE, GUARD_TOWER_JAPANESE],
@@ -487,11 +479,8 @@ export const connectionsToAddMatrices = {
         [YUMI_HORSE_ARCHER, ASYMMETRICAL_BOWS],
 
         [CASTLE, OYUMI],
-        // [CASTLE, ONMYOJI_HERO],
         [CASTLE, DRAFT_HORSES],
         [CASTLE, KUMIKI_CE],
-        // [CASTLE, ENGINEERS],
-        // [CASTLE, ADVANCED_FORTIFICATIONS],
         [CASTLE, EIGHT_BANNERS],
         [OYUMI, MECHANICAL_ARTISANS],
         [ONMYOJI_HERO, ONMYODO],
@@ -535,18 +524,13 @@ export const connectionsToAddMatrices = {
         [JOROGUMO, DEADLY_SNARE],
         [WANYŪDŌ, CONDEMNED_SOUL],
         [ONI, DEADLY_RAGE],
-        // [TEMPLE_JAPANESE, DEN_DEN_DRUMS],
         [TEMPLE_JAPANESE, IVORY_NETSUKE],
         [KITSUNE, WISDOM_OF_NINE],
         [RAIJU, THUNDEROUS_PRESENCE],
         [SHINIGAMI, ETERNAL_HAUNTING],
-        // [ETERNAL_HAUNTING, VENGEFUL_SHINIGAMI],
         [ASURA, BURNING_MALEVOLENCE],
-
         
         [SHRINE, SACRED_CUSTODIANS],
-        // [SHRINE,GOHEI_WANDS],
-        // [SHRINE, SAKURA_GARDENS],
 
         [SENTRY_TOWER_JAPANESE, SIGNAL_FIRES],
         [SENTRY_TOWER_JAPANESE, GUARD_TOWER_JAPANESE],
@@ -647,7 +631,7 @@ export const connectionsToAddMatrices = {
         [HEAVY_WARSHIPS, CHAMPION_WARSHIPS],
 
         [TEMPLE_CHINESE, PIONEER_HERO_TE],
-        [TEMPLE_CHINESE, DIVINE_LIGHT_TE], // need to make build specific version of these carets for conenction logic
+        [TEMPLE_CHINESE, DIVINE_LIGHT_TE],
         [TEMPLE_CHINESE, YAZI],
         [TEMPLE_CHINESE, SPOILS_OF_WAR],
         [YAZI, SON_OF_LOONG],
@@ -1054,9 +1038,7 @@ export const connectionsToAddMatrices = {
         [TRANSPORT_SHIP_GREEK, ENCLOSED_DECK],
         [ARGONAUTS, THE_ARGO_HERO],
         [HEAVY_WARSHIPS, CHAMPION_WARSHIPS],
-        // [SCYLLA, CHTHONIC_RITES], change to building specific caret
 
-        // [TEMPLE_GREEK, VAULTS OF EREBUS],
         [TEMPLE_GREEK, CYCLOPS],
         [TEMPLE_GREEK, PEGASUS],
         [CYCLOPS, WILL_OF_KRONOS],
@@ -1065,7 +1047,6 @@ export const connectionsToAddMatrices = {
         [NEMEAN_LION, ROAR_OF_ORTHUS], 
         [CHIMERA, FLAMES_OF_TYPHON],
         [COLOSSUS, HAND_OF_TALOS],
-        // [HAND_OF_TALOS, SHOULDER_OF_TALOS],
 
         [SENTRY_TOWER_GREEK, SIGNAL_FIRES],
         [SENTRY_TOWER_GREEK, WATCH_TOWER_GREEK],
@@ -1129,7 +1110,6 @@ export const connectionsToAddMatrices = {
         [TOWN_CENTER_GREEK, THESEUS_HERO_TC],
         [TOWN_CENTER_GREEK, DIVINE_BLOOD],
         [MASONS, ARCHITECTS],
-        // [SECRETS_OF_THE_TITANS, TITAN_GATE_BUILDING],
 
         [STOREHOUSE, PICKAXE],
         [PICKAXE, SHAFT_MINE],
@@ -1158,7 +1138,6 @@ export const connectionsToAddMatrices = {
         [HEAVY_WARSHIPS, CHAMPION_WARSHIPS],
         [SCYLLA, CHTHONIC_RITES_DK], 
 
-        // [TEMPLE_GREEK, VAULTS OF EREBUS],
         [TEMPLE_GREEK, CYCLOPS],
         [TEMPLE_GREEK, PEGASUS],
         [PEGASUS, WINGED_MESSENGER],
@@ -1168,7 +1147,6 @@ export const connectionsToAddMatrices = {
         [HYDRA, CHTHONIC_RITES_TG],
         [CHIMERA, FLAMES_OF_TYPHON],
         [COLOSSUS, HAND_OF_TALOS],
-        // [HAND_OF_TALOS, SHOULDER_OF_TALOS],
 
         [SENTRY_TOWER_GREEK, SIGNAL_FIRES],
         [SENTRY_TOWER_GREEK, WATCH_TOWER_GREEK],
@@ -1332,7 +1310,6 @@ export const connectionsToAddMatrices = {
         [TOWN_CENTER_EGYPTIAN, LABORER],
         [TOWN_CENTER_EGYPTIAN, SKIN_OF_THE_RHINO],
         [TOWN_CENTER_EGYPTIAN, MERCENARY],
-        // [TOWN_CENTER_EGYPTIAN, PRIEST_HERO],
         [TOWN_CENTER_EGYPTIAN, PHARAOH_HERO_TC],
         [MASONS, ARCHITECTS],
 
@@ -1370,7 +1347,6 @@ export const connectionsToAddMatrices = {
         [TEMPLE_EGYPTIAN, HANDS_OF_THE_PHARAOH],
         [TEMPLE_EGYPTIAN, WADJET],
         [SPHINX, CRIOSPHINX],
-        // [CRIOSPHINX, HIERACOSPHINX],
         [PETSUCHOS, CROCODILOPOLIS],
         [SCARAB, CRIMSON_LINEN_TE],
         [MUMMY, ATEF_CROWN],
@@ -1433,14 +1409,13 @@ export const connectionsToAddMatrices = {
 
         [SIEGE_WORKS, FORCE_OF_THE_WEST_WIND],
         [SIEGE_WORKS, SIEGE_TOWER],
-        [SIEGE_WORKS, DRAFT_HORSES], // need to get ride of norse in name   
+        [SIEGE_WORKS, DRAFT_HORSES],
 
     ],
 
     isis: [
         [TOWN_CENTER_EGYPTIAN, LABORER],
         [TOWN_CENTER_EGYPTIAN, MERCENARY],
-        // [TOWN_CENTER_EGYPTIAN, PRIEST_HERO],
         [TOWN_CENTER_EGYPTIAN, PHARAOH_HERO_TC],
         [MASONS, ARCHITECTS],
 
@@ -1476,15 +1451,12 @@ export const connectionsToAddMatrices = {
 
         [TEMPLE_EGYPTIAN, PRIEST_HERO_TE],
         [TEMPLE_EGYPTIAN, HANDS_OF_THE_PHARAOH],
-        // [TEMPLE_EGYPTIAN, NECROPOLIS],
         [TEMPLE_EGYPTIAN, ANUBITE],
         [ANUBITE, FEET_OF_THE_JACKAL],
         [SPHINX, CRIOSPHINX],
-        // [CRIOSPHINX, HIERACOSPHINX],
         [TEMPLE_EGYPTIAN, NEBTY_TE],
         [PETSUCHOS, CROCODILOPOLIS],
         [MUMMY, ATEF_CROWN],
-        // [TEMPLE_EGYPTIAN, NEW_KINGDOM],
 
         [SENTRY_TOWER_EGYPTIAN, SIGNAL_FIRES],
         [SIGNAL_FIRES, CARRIER_PIGEONS],
@@ -1539,7 +1511,7 @@ export const connectionsToAddMatrices = {
 
         [SIEGE_WORKS, FORCE_OF_THE_WEST_WIND],
         [SIEGE_WORKS, SIEGE_TOWER],
-        [SIEGE_WORKS, DRAFT_HORSES], // need to get ride of norse in name
+        [SIEGE_WORKS, DRAFT_HORSES],
     ],
 
     set: [
@@ -1592,7 +1564,6 @@ export const connectionsToAddMatrices = {
         [TEMPLE_EGYPTIAN, HANDS_OF_THE_PHARAOH],
         [TEMPLE_EGYPTIAN, CLAIRVOYANCE],
         [SPHINX, CRIOSPHINX],
-        // [CRIOSPHINX, HIERACOSPHINX],
         [ANUBITE, FEET_OF_THE_JACKAL],
         [TEMPLE_EGYPTIAN, NEBTY_TE],
         [SCARAB, CRIMSON_LINEN_TE],
@@ -1621,7 +1592,6 @@ export const connectionsToAddMatrices = {
         [MARKET_EGYPTIAN, CAMEL_CARAVAN],
         [MARKET_EGYPTIAN, TAX_COLLECTORS],
         [TAX_COLLECTORS, AMBASSADORS],
-        // [MARKET_EGYPTIAN, DARK_WATER],
 
         [BARRACKS, SPEARMAN],
         [SPEARMAN, MEDIUM_SPEARMEN],
@@ -1655,7 +1625,7 @@ export const connectionsToAddMatrices = {
 
         [SIEGE_WORKS, FORCE_OF_THE_WEST_WIND],
         [SIEGE_WORKS, SIEGE_TOWER],
-        [SIEGE_WORKS, DRAFT_HORSES], // need to get ride of norse in name
+        [SIEGE_WORKS, DRAFT_HORSES], 
     ],
 
     thor: [
@@ -1671,7 +1641,7 @@ export const connectionsToAddMatrices = {
             [SHAFT_MINE, QUARRY],
             [HAND_AXE, BOW_SAW],
             [BOW_SAW, CARPENTERS],
-            [OX_CART, PLOW], //
+            [OX_CART, PLOW], 
             [PLOW, IRRIGATION],
             [IRRIGATION, FLOOD_CONTROL],
 
@@ -1686,7 +1656,7 @@ export const connectionsToAddMatrices = {
             [PURSE_SEINE, SALT_AMPHORA],
             [LONGBOAT, LONG_SERPENT],
             [DREKI, ARCTIC_WINDS],
-            [HEAVY_WARSHIPS, CHAMPION_WARSHIPS], //need to rename to CHAMPION_WARSHIPS
+            [HEAVY_WARSHIPS, CHAMPION_WARSHIPS],
 
             [TEMPLE_NORSE, HERSIR_HERO_TN],
             [TEMPLE_NORSE, TROLL],
@@ -1766,7 +1736,7 @@ export const connectionsToAddMatrices = {
             [SHAFT_MINE, QUARRY],
             [HAND_AXE, BOW_SAW],
             [BOW_SAW, CARPENTERS],
-            [OX_CART, PLOW], //
+            [OX_CART, PLOW], 
             [PLOW, IRRIGATION],
             [IRRIGATION, FLOOD_CONTROL],
 
@@ -1781,7 +1751,7 @@ export const connectionsToAddMatrices = {
             [PURSE_SEINE, SALT_AMPHORA],
             [DREKI, ARCTIC_WINDS],
             [KRAKEN, WRATH_OF_THE_DEEP],
-            [HEAVY_WARSHIPS, CHAMPION_WARSHIPS], //need to rename to CHAMPION_WARSHIPS
+            [HEAVY_WARSHIPS, CHAMPION_WARSHIPS],
 
             [TEMPLE_NORSE, HERSIR_HERO_TN],
             [TEMPLE_NORSE, EINHERI],
@@ -1801,7 +1771,7 @@ export const connectionsToAddMatrices = {
             [ARMORY_NORSE, COPPER_SHIELDS],
             [COPPER_WEAPONS, BRONZE_WEAPONS],
             [COPPER_ARMOR, BRONZE_ARMOR],
-            [COPPER_SHIELDS, BRONZE_SHIELDS], // check if shield should be plural
+            [COPPER_SHIELDS, BRONZE_SHIELDS], 
             [ARMORY_NORSE, BALLISTICS],
             [BRONZE_WEAPONS, IRON_WEAPONS],
             [BRONZE_ARMOR, IRON_ARMOR],
@@ -1855,7 +1825,7 @@ export const connectionsToAddMatrices = {
             [SHAFT_MINE, QUARRY],
             [HAND_AXE, BOW_SAW],
             [BOW_SAW, CARPENTERS],
-            [OX_CART, PLOW], //
+            [OX_CART, PLOW], 
             [PLOW, IRRIGATION],
             [IRRIGATION, FLOOD_CONTROL],
 
@@ -1892,7 +1862,7 @@ export const connectionsToAddMatrices = {
             [ARMORY_NORSE, COPPER_SHIELDS],
             [COPPER_WEAPONS, BRONZE_WEAPONS],
             [COPPER_ARMOR, BRONZE_ARMOR],
-            [COPPER_SHIELDS, BRONZE_SHIELDS], // check if shield should be plural
+            [COPPER_SHIELDS, BRONZE_SHIELDS], 
             [ARMORY_NORSE, DWARVEN_BREASTPLATE],
             [BRONZE_WEAPONS, IRON_WEAPONS],
             [BRONZE_ARMOR, IRON_ARMOR],
@@ -1949,7 +1919,7 @@ export const connectionsToAddMatrices = {
             [SHAFT_MINE, QUARRY],
             [HAND_AXE, BOW_SAW],
             [BOW_SAW, CARPENTERS],
-            [OX_CART, PLOW], //
+            [OX_CART, PLOW], 
             [PLOW, IRRIGATION],
             [IRRIGATION, FLOOD_CONTROL],
 
@@ -1963,11 +1933,9 @@ export const connectionsToAddMatrices = {
             [TRANSPORT_SHIP_NORSE, ENCLOSED_DECK],
             [PURSE_SEINE, SALT_AMPHORA],
             [LONGBOAT, LONG_SERPENT],
-            // [DRAGON_SHIP, GRASP_OF_RAN],
             [HEAVY_WARSHIPS, CHAMPION_WARSHIPS], 
 
             [TEMPLE_NORSE, HERSIR_HERO_TN],
-            // [TEMPLE_NORSE, VALKYRIE],
             [TEMPLE_NORSE, DRAUGR],
             [DRAUGR, VALGALDR],
             [EINHERI, GJALLARHORN],
@@ -1985,7 +1953,7 @@ export const connectionsToAddMatrices = {
             [ARMORY_NORSE, COPPER_SHIELDS],
             [COPPER_WEAPONS, BRONZE_WEAPONS],
             [COPPER_ARMOR, BRONZE_ARMOR],
-            [COPPER_SHIELDS, BRONZE_SHIELDS], // check if shield should be plural
+            [COPPER_SHIELDS, BRONZE_SHIELDS], 
             [BRONZE_WEAPONS, IRON_WEAPONS],
             [BRONZE_ARMOR, IRON_ARMOR],
             [BRONZE_SHIELDS, IRON_SHIELDS],
@@ -2147,7 +2115,6 @@ export const connectionsToAddMatrices = {
         [DOCK_ATLANTEAN, BIREME],
         [DOCK_ATLANTEAN, FIRE_SHIP],
         [DOCK_ATLANTEAN, SIEGE_BIREME],
-        // [DOCK_ATLANTEAN, HEROIC_FLEET],
         [FISHING_SHIP_ATLANTEAN, PURSE_SEINE],
         [PURSE_SEINE, SALT_AMPHORA],
         [TRANSPORT_SHIP_ATLANTEAN, ENCLOSED_DECK],
@@ -2158,7 +2125,6 @@ export const connectionsToAddMatrices = {
         [TEMPLE_ATLANTEAN, ORACLE_UNIT],
         [TEMPLE_ATLANTEAN, EMPYRIAN_SPEED],
         [TEMPLE_ATLANTEAN, PERCEPTION],
-        // [TEMPLE_ATLANTEAN, HEART_OF_THE_TITANS],
         [PROMETHEAN, ALLUVIAL_CLAY],
         [TEMPLE_ATLANTEAN, SATYR],
         [SATYR, GEMINI],
@@ -2250,7 +2216,6 @@ export const connectionsToAddMatrices = {
         [DOCK_ATLANTEAN, BIREME],
         [DOCK_ATLANTEAN, FIRE_SHIP],
         [DOCK_ATLANTEAN, SIEGE_BIREME],
-        // [DOCK_ATLANTEAN, HEROIC_FLEET],
         [FISHING_SHIP_ATLANTEAN, PURSE_SEINE],
         [PURSE_SEINE, SALT_AMPHORA],
         [TRANSPORT_SHIP_ATLANTEAN, ENCLOSED_DECK],
@@ -2300,7 +2265,6 @@ export const connectionsToAddMatrices = {
         [HEAVY_RANGED_SOLDIERS_MB, CHAMPION_RANGED_SOLDIERS_MB],
         [MILITARY_BARRACKS, MURMILLO],
         [MILITARY_BARRACKS, CONTARIUS],
-        // [MILITARY_BARRACKS, LEVY_MAINLINE_SOLDIERS],
         [LEVY_MAINLINE_SOLDIERS, CONSCRIPT_MAINLINE_SOLDIERS],
         [HEAVY_CAVALRY_ATLANTEAN, CHAMPION_CAVALRY_ATLANTEAN],
         [MILITARY_BARRACKS, BITE_OF_THE_SHARK_MB],
