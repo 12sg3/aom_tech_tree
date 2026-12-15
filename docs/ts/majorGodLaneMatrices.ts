@@ -1098,7 +1098,7 @@ export const majorGodLaneMatrices = {
             [], // archaic_1
             [], // archaic_2
             [ARMORY_JAPANESE], // classical_1
-            [COPPER_WEAPONS, COPPER_ARMOR, COPPER_SHIELDS, HUNTERS_STRENGTH_GH, BALLISTICS], // classical_2
+            [COPPER_WEAPONS, COPPER_ARMOR, COPPER_SHIELDS, HUNTERS_STRENGTH_AY, BALLISTICS], // classical_2
             [BRONZE_WEAPONS, BRONZE_ARMOR, BRONZE_SHIELDS], // heroic_1
             [], // heroic_2
             [], // heroic_3
