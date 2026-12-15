@@ -223,9 +223,13 @@ minorGodDetails.ts:189 Uncaught TypeError: Cannot read properties of null (readi
 #### 04-Dec-26
     # Ocpatli Infusions need to added war hut caret varient for quetz
 
+### 11-Dec-26
+    # hunter's strength carets need to be changed for Susanoo, there is a missing conneciton and highlighting bug
 
 
-
+######
+###revisist
+# -> Learn C Programmnig: Pointer to Functions 
 
 
 
