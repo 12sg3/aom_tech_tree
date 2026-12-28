@@ -589,7 +589,11 @@ export function getHelpText(name, id) {
                 if (effect.type === 'Data' && effect.subtype === 'MaximumVelocity') {
                     descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: Speed +${Math.round((Number(effect.amount) - 1) * 100)}%`;
                 }
-                if (effect.type === 'Data' && effect.subtype === 'Hitpoints') {
+                // add && target.text === 'LogicalTypeUnitIsConstructed' ,case for mansons and architecture
+                if (effect.type === 'Data' && effect.subtype === 'Hitpoints' && effect.target.text === 'LogicalTypeUnitIsConstructed') {
+                    continue;
+                }
+                else if (effect.type === 'Data' && effect.subtype === 'Hitpoints') {
                     descriptionTextBR += `<br>• ${formatEffectText(effect.target.text)}: Hitpoints +${Math.round((Number(effect.amount) - 1) * 100)}%`;
                 }
                 // for Godi, (Hero) is missing in effect.target.text
